@@ -1,0 +1,26 @@
+VCS 
+
+APP1  (Code1)
+
+Server1 (Code) - CodeV1 , CodeV2 
+CodeV2 
+
+Versioning  - CodeV1 
+              CodeV2
+              Codev3  (Not working)
+
+Who made changes? User - programmer V1,V2,V3 
+
+
+VCS -Github, Gitllab, Bitbucket
+
+
+
+Distributed 
+versioning  V1 , (Team)
+V2 = V1 + Feature1  Grigor  date
+V3 = V2 + Feature3 Artur  date 
+
+Security 
+
+Architect -----> review ,approve 

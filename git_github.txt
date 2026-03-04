@@ -24,3 +24,24 @@ V3 = V2 + Feature3 Artur  date
 Security 
 
 Architect -----> review ,approve 
+
+
+
+git 
+
+
+
+
+local ----> staging ------> commit ----->github (push)
+
+
+
+
+
+MAIN - MASTER 500
+Grigor  -  Book1  Branch1   500 
+Artur - Book2   branch2   500 
+Milena -book3   branch3   500 
+
+MASTER 500 + 200 (Artur )  - MERGE  = 700 (MASTER -MAIn )
+ 
